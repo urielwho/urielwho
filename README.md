@@ -2,7 +2,7 @@
 
 Full Stack Developer focused on web development with JavaScript, React and Node.js.
 
-I enjoy coding and learning something new. 
+I enjoy coding and learning new things.
 
 # Tech Stack
 JavaScript • React • Node.js • Python • Java • PostgreSQL • Docker • Git • Linux
