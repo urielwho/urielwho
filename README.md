@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi there, I'm Uriel 👋
+
+Full Stack Developer focused on web development with JavaScript, React and Node.js.
+
+I enjoy coding and learning something new. 
+
+# Tech Stack
+JavaScript • React • Node.js • Python • Java • PostgreSQL • Docker • Git • Linux
 
 <!--
 **urielwho/urielwho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
